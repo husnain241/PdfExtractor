@@ -1,0 +1,6 @@
+@PdfExtractor.API_HostAddress = http://localhost:5009
+
+GET {{PdfExtractor.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
